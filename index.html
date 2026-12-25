@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090a0d"><title>سینِمود | امشب چی ببینم؟</title>
+<link rel="preload" as="image" href="img/bg157336.webp"><link rel="stylesheet" href="style.css">
+<body>
+<header><div class="wrap flex">
+<div class="brand" dir="ltr"><svg width="39" height="39" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path stroke="currentColor" stroke-width="5.3" stroke-linecap="round" d="M34 10A17 17 0 1 0 34 32"/><path fill="currentColor" d="M16 12Q16 10 18 11L33 20Q35 21 33 22L18 31Q16 32 16 30Z"/></svg><div>Cine<b>Mood</b><small>BY CODYN</small></div></div>
+<nav><button id="saved"><i data-i="save"></i>ذخیره‌ها<span id="badge"></span></button><button id="help" aria-label="راهنما"><i data-i="help"></i></button></nav>
+</div></header>
+<main>
+<section class="hero">
+<div class="art"><img id="scene" src="img/bg157336.webp" alt=""></div>
+<div class="wrap stage">
+<div class="finder">
+<div class="eyebrow"><i data-i="magic"></i>پیشنهاد فیلم با هوش مصنوعی</div>
+<h1>امشب چی <em>ببینم؟</em></h1>
+<p>سه فیلمی که دوست داری رو انتخاب کن تا سلیقه‌ت رو بشناسم.</p>
+<button id="search"><i data-i="search"></i>جستجوی نام فیلم...<span id="counter"></span></button>
+<div id="chips"></div>
+<div class="filters"><button id="mood"><i data-i="smile"></i><span>حال‌وهوا</span><i data-i="down"></i></button><button id="time"><i data-i="clock"></i><span>مدت فیلم</span><i data-i="down"></i></button></div>
+<button class="primary" id="recommend"><i data-i="magic"></i>فیلممو پیدا کن</button>
+</div>
+<div class="featured" dir="ltr">
+<div class="movieLine"><button id="feature" dir="ltr">Interstellar</button><span id="year">2014</span></div>
+<div class="slider"><button id="prev" aria-label="تصویر قبلی"><i data-i="left"></i></button><div id="dots"></div><button id="next" aria-label="تصویر بعدی"><i data-i="right"></i></button></div>
+</div></div></section>
+<section class="wrap popular">
+<div class="flex"><h2><i data-i="fire"></i>فیلم‌های محبوب</h2><div class="arrows"><button id="back" aria-label="فیلم‌های قبلی"><i data-i="right"></i></button><button id="more" aria-label="فیلم‌های بعدی"><i data-i="left"></i></button></div></div>
+<div id="rail"></div></section>
+<footer class="wrap"><span>ساخته‌شده با ♥ توسط کودین</span><button id="about">اطلاعات فیلم‌ها و منابع</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="flex top"><h2 id="modalTitle"></h2><button id="close" aria-label="بستن"><i data-i="x"></i></button></div><div id="content"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
